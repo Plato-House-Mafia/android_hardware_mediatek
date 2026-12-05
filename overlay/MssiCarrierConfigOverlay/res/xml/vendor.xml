@@ -223,6 +223,10 @@
         <int name="carrier_default_wfc_ims_mode_int" value="1" />
         <boolean name="editable_wfc_mode_bool" value="false" />
     </carrier_config>
+    <!-- Telkomsel Indonesia -->
+    <carrier_config cid="787">
+        <string name="default_preferred_apn_name_string">internet</string>
+    </carrier_config>
     <carrier_config cid="788">
         <boolean name="support_video_conference_call_bool" value="true" />
     </carrier_config>
@@ -1354,11 +1358,11 @@
     <carrier_config mcc="214" mnc="38">
         <boolean name="support_video_conference_call_bool" value="true" />
     </carrier_config>
-    <carrier_config mcc="231" mnc="3">
+    <carrier_config mcc="231" mnc="03">
         <boolean name="carrier_default_wfc_ims_roaming_enabled_bool" value="true" />
         <boolean name="carrier_default_wfc_ims_enabled_bool" value="true" />
     </carrier_config>
-    <carrier_config mcc="232" mnc="4">
+    <carrier_config mcc="232" mnc="04">
         <int name="carrier_default_wfc_ims_mode_int" value="1" />
         <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
         <boolean name="carrier_default_wfc_ims_enabled_bool" value="true" />
@@ -1373,7 +1377,7 @@
         <boolean name="carrier_default_wfc_ims_enabled_bool" value="true" />
         <boolean name="editable_wfc_mode_bool" value="false" />
     </carrier_config>
-    <carrier_config gid1="50" mcc="240" mnc="7">
+    <carrier_config gid1="50" mcc="240" mnc="07">
         <int name="carrier_default_wfc_ims_mode_int" value="1" />
         <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
         <boolean name="carrier_default_wfc_ims_enabled_bool" value="true" />
@@ -1413,7 +1417,7 @@
         <boolean name="carrier_default_wfc_ims_enabled_bool" value="true" />
         <boolean name="editable_wfc_mode_bool" value="false" />
     </carrier_config>
-    <carrier_config mcc="310" mnc="0">
+    <carrier_config mcc="310" mnc="000">
         <boolean name="ignore_rtt_mode_setting_bool" value="true" />
         <int name="cdma_3waycall_flash_delay_int" value="300" />
         <boolean name="rtt_supported_bool" value="true" />
@@ -1425,19 +1429,19 @@
         <boolean name="call_forwarding_when_unreachable_supported_bool" value="false" />
         <boolean name="editable_wfc_roaming_mode_bool" value="true" />
     </carrier_config>
-    <carrier_config mcc="310" mnc="4">
+    <carrier_config mcc="310" mnc="004">
         <int name="carrier_default_wfc_ims_mode_int" value="1" />
         <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
         <boolean name="editable_wfc_mode_bool" value="false" />
         <boolean name="editable_wfc_roaming_mode_bool" value="true" />
     </carrier_config>
-    <carrier_config mcc="310" mnc="5">
+    <carrier_config mcc="310" mnc="005">
         <int name="carrier_default_wfc_ims_mode_int" value="1" />
         <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
         <boolean name="editable_wfc_mode_bool" value="false" />
         <boolean name="editable_wfc_roaming_mode_bool" value="true" />
     </carrier_config>
-    <carrier_config mcc="310" mnc="6">
+    <carrier_config mcc="310" mnc="006">
         <int name="carrier_default_wfc_ims_mode_int" value="1" />
         <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
         <boolean name="editable_wfc_mode_bool" value="false" />
@@ -1650,7 +1654,7 @@
         <boolean name="rtt_supported_bool" value="true" />
         <boolean name="support_video_conference_call_bool" value="true" />
     </carrier_config>
-    <carrier_config mcc="311" mnc="0">
+    <carrier_config mcc="311" mnc="000">
         <boolean name="use_otasp_for_provisioning_bool" value="true" />
         <int name="cdma_3waycall_flash_delay_int" value="300" />
         <boolean name="call_forwarding_when_unreachable_supported_bool" value="false" />
@@ -1746,7 +1750,7 @@
         <boolean name="rtt_upgrade_supported_bool" value="true" />
         <boolean name="rtt_downgrade_supported_bool" value="true" />
     </carrier_config>
-    <carrier_config mcc="334" mnc="2">
+    <carrier_config mcc="334" mnc="02">
         <string-array name="carrier_data_call_permanent_failure_strings" num="17">
             <item value="OPERATOR_BARRED" />
             <item value="MISSING_UNKNOWN_APN" />
@@ -1797,10 +1801,10 @@
         <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
         <boolean name="support_video_conference_call_bool" value="true" />
     </carrier_config>
-    <carrier_config mcc="410" mnc="8">
+    <carrier_config mcc="410" mnc="08">
         <boolean name="support_video_conference_call_bool" value="true" />
     </carrier_config>
-    <carrier_config mcc="420" mnc="6">
+    <carrier_config mcc="420" mnc="06">
         <boolean name="carrier_default_wfc_ims_enabled_bool" value="true" />
     </carrier_config>
     <carrier_config mcc="420" mnc="9">
@@ -1814,13 +1818,13 @@
     <carrier_config mcc="452" mnc="6">
         <int name="carrier_default_wfc_ims_mode_int" value="1" />
     </carrier_config>
-    <carrier_config mcc="455" mnc="2">
+    <carrier_config mcc="455" mnc="02">
         <boolean name="allow_hold_video_call_bool" value="false" />
     </carrier_config>
-    <carrier_config mcc="455" mnc="7">
+    <carrier_config mcc="455" mnc="07">
         <boolean name="allow_hold_video_call_bool" value="false" />
     </carrier_config>
-    <carrier_config mcc="460" mnc="6">
+    <carrier_config mcc="460" mnc="06">
         <boolean name="allow_hold_video_call_bool" value="false" />
     </carrier_config>
     <carrier_config mcc="460" mnc="12">
@@ -1875,7 +1879,7 @@
         <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
         <boolean name="carrier_default_wfc_ims_enabled_bool" value="true" />
     </carrier_config>
-    <carrier_config mcc="547" mnc="5">
+    <carrier_config mcc="547" mnc="05">
         <boolean name="carrier_allow_transfer_ims_call_bool" value="true" />
         <int name="carrier_default_wfc_ims_mode_int" value="1" />
     </carrier_config>

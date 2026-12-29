@@ -4,13 +4,7 @@
 // SPDX-License-Identifier: Apache-2.0
 //
 
-java_library {
-    name: "mediatek-telecom-common",
-    installable: true,
-    system_ext_specific: true,
-    use_generic_config: true,
-
-    srcs: [
-        "src/**/*.java",
-    ],
+filegroup {
+    name: "plato-mediatek-telecom-common-sources",
+    srcs: ["src/**/*.java"],
 }
